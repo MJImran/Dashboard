@@ -1,6 +1,6 @@
 import Sidebar from "../Sidebar/Sidebar";
 import Topbar from "../Topbar/Topbar";
-import Dashboard from "../../pages/Dashboard";
+import Dashboard from "../../pages/Dashboard/Dashboard";
 import Footer from "../Footer/Footer";
 import styles from "./Layout.module.css";
 

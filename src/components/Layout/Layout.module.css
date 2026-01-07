@@ -13,34 +13,45 @@ body::-webkit-scrollbar {
   grid-template-areas: "navbar navbar" "sidebar main" "footer footer";
 }
 .container > header {
+  color: #fff;
+  padding: 16px 32px;
+  justify-content: space-between;
+  display: flex;
   top: 0;
   position: sticky;
   grid-area: navbar;
   background-color: rgb(58, 42, 23);
 }
 .container > aside {
-  height: calc(100vh - 52px);
-  top: 40px;
+  height: calc(100vh - 52px - 42.4px);
+  top: 56px;
   position: sticky;
   align-self: start;
   grid-area: sidebar;
   background-color: antiquewhite;
 }
 .container > main {
+  padding: 1rem 2rem;
+  line-height: 1.2rem;
+  letter-spacing: 0.5px;
   grid-area: main;
-  background-color: blue;
+  background-color: #f5f7fa;
   overflow-y: scroll;
+}
+.container > main > h1 {
+  margin-bottom: 24px;
 }
 .container > main::-webkit-scrollbar {
   display: none;
 }
 .container > footer {
-  padding: 24px;
+  padding: 12px 24px;
   position: fixed;
   bottom: 0;
   width: 100%;
   grid-area: footer;
   background-color: rgb(58, 42, 23);
+  color: #fff;
 }
 
 @media (max-width: 768px) {
